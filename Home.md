@@ -6,7 +6,7 @@ Blommensbergsskolan är en kommunal Kulturskolasom är inriktad mot musik, bild 
 
 ## **1.2 Målgrupper, Personas och Scenarios**
 ### Målgrupper:
-Målgruppen som vi inriktar oss på inom detta projekt är vuxna föräldrar som har barn som vill börja på skolan. Hemsidan ska såklart också vara till för eleverna som går på skolan.
+Målgruppen som vi inriktar oss på inom detta projekt är vuxna föräldrar som har barn som tänker sig att börja på skolan. Hemsidan ska såklart också vara till för eleverna som går på skolan.
 ...
 ### Personas:
 ...
